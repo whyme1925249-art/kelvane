@@ -1,0 +1,153 @@
+# Kelvane
+
+> Kelvane is a production automation company. It makes machine data processors, AI vision cameras, conveyors, automated storage and robots, and builds custom software and industrial IoT systems.
+
+## Products
+
+- [Core](https://whyme1925249-art.github.io/kelvane/core.html): Machine data processor. Reads machine signals over industrial protocols, reports OEE and controls machines. Five sizes for 1 to 20 machines.
+- [Sight](https://whyme1925249-art.github.io/kelvane/sight.html): Machine-vision camera. AI inspection camera with on-board inference under 20 ms and an IP67 housing. Three models at 60, 45 and 30 frames a second.
+- [Run](https://whyme1925249-art.github.io/kelvane/run.html): Modular conveyor. Belt, roller and chain conveyors with variable-speed drives up to 2.0 m/s.
+- [Stack](https://whyme1925249-art.github.io/kelvane/stack.html): Automated storage and retrieval system. Cranes and shuttles that store, track and retrieve goods under software control.
+- [Crew](https://whyme1925249-art.github.io/kelvane/robots.html): Industrial robots. Cobot, SCARA, delta, mobile and heavy articulated robots with payloads up to 50 kg.
+
+## Pages
+
+- [Home](https://whyme1925249-art.github.io/kelvane/): Kelvane builds AI inspection cameras, robots, conveyors, automated storage and machine data software that run production lines on live data.
+- [Products](https://whyme1925249-art.github.io/kelvane/products.html): Compare the five Kelvane products: a machine data processor, AI vision cameras, modular conveyors, an automated storage and retrieval system, and robots.
+- [Core](https://whyme1925249-art.github.io/kelvane/core.html): Core connects to PLCs, drives and sensors, reports live OEE and controls 1 to 20 machines. Try the OEE calculator and choose from five sizes.
+- [Sight](https://whyme1925249-art.github.io/kelvane/sight.html): Sight is an industrial AI camera that finds defects, reads codes, measures and counts, with decisions in under 20 ms. Compare three models.
+- [Run](https://whyme1925249-art.github.io/kelvane/run.html): Run conveyors move goods at up to 2.0 m/s and sort by barcode or weight. Work out items per minute and choose a belt, roller or chain surface.
+- [Stack](https://whyme1925249-art.github.io/kelvane/stack.html): Stack stores goods in tall racks and brings them to the operator by crane or shuttle. Estimate how many totes your building height could hold.
+- [Robots](https://whyme1925249-art.github.io/kelvane/robots.html): Meet five industrial robots with payloads from 5 to 50 kg. Drive a live 3D robot arm, compare types and see how a robot cell joins your line.
+- [Services](https://whyme1925249-art.github.io/kelvane/services.html): ERP, SaaS, APIs, cloud and modernisation, plus industrial IoT over MQTT, OPC UA and Modbus, with sensors, gateways and controllers from one team.
+- [Software](https://whyme1925249-art.github.io/kelvane/software.html): Kelvane builds custom ERP, CRM, HR and SaaS software, plus APIs, cloud, testing and modernisation, with documented code your team can maintain.
+- [IoT](https://whyme1925249-art.github.io/kelvane/iot.html): Connect PLCs, sensors and machines over MQTT, OPC UA and Modbus, with dashboards, alerts and automation, plus sensors, gateways and controllers.
+- [Company](https://whyme1925249-art.github.io/kelvane/company.html): Kelvane is a production automation company. See what we hold to and how we connect, map, launch and improve a plant without replacing its machines.
+- [Get a quote](https://whyme1925249-art.github.io/kelvane/quote.html): Tell Kelvane about your machines, line or plant and ask for a price on cameras, robots, conveyors, storage, software or IoT.
+
+## Questions and answers
+
+### What is the difference between a cobot and an industrial robot?
+
+A cobot, or collaborative robot, is built to share space with people. It moves lighter loads and senses contact. A heavy industrial arm lifts more and usually works behind guarding. At Kelvane, Pal is the cobot and Ox is the heavy arm.
+
+### How much can a Kelvane robot lift?
+
+Pal lifts 5, 10 or 16 kg depending on the version. Ox lifts 20 to 50 kg.
+
+### How long does a first robot cell take?
+
+Plan on four to six weeks from the site assessment for a first cell. The task, tooling and safety work decide the exact time.
+
+### Do operators need to write code?
+
+No. Pal is taught in an app with a visual flow builder or with a teach pendant. Developers can also use ROS 2.
+
+### Can one team handle both software and hardware?
+
+Yes. Kelvane covers the sensor, the network, the software and the screen, so there is one point of contact.
+
+### How do projects start?
+
+With a short discovery phase. We map goals, users and machines, then agree the first piece to build.
+
+### Do we have to replace our machines or PLCs?
+
+No. Kelvane works alongside existing PLCs, SCADA and ERP. New equipment is added only where it is needed.
+
+### Can we start small?
+
+Yes. Core 1 connects a single machine, so a plant can begin with one cell and add capacity later.
+
+### What does Kelvane measure?
+
+Output, OEE, downtime and its causes, scrap, stock and on-time dispatch.
+
+### What should I include in a quote request?
+
+Say what you make, how many machines and shifts you run, and what goes wrong most often. A floor plan or photos help later, but you do not need them to start.
+
+### Can I ask for one product only?
+
+Yes. Each product works alone, and the quote covers only what you choose.
+
+### Do I need to know the exact model?
+
+No. Describe the job and an engineer will suggest the size or type.
+
+### Do Kelvane products work with each other?
+
+Yes. Core collects data from Sight, Run, Stack and Crew, so one screen shows the whole line. Each product also works alone.
+
+### Do they work with machines we already own?
+
+Yes. Core reads common industrial protocols, including Modbus, OPC UA and MQTT, and runs beside existing PLCs, SCADA and ERP.
+
+### What is a machine data processor?
+
+A machine data processor, or MDP, is a controller that connects to factory machines, reads their signals, turns them into figures such as cycle time and OEE, and sends commands back. Core is the Kelvane MDP. It comes in five sizes, for 1 to 20 machines.
+
+### Which protocols does Core support?
+
+Modbus, OPC UA and MQTT, as well as Allen-Bradley and Siemens controllers. Other systems can connect through a REST API and webhooks.
+
+### What is a good OEE score?
+
+85% is often quoted as a world-class target for discrete manufacturing, but the useful comparison is with your own line last month.
+
+### Which Sight camera should I choose?
+
+Choose Sight 60 for small parts, caps and labels at 60 frames a second. Choose Sight 45 for most lines, because its lens adjusts. Choose Sight 30 for pallets, large parts and wide scenes.
+
+### How does an AI inspection camera learn?
+
+You show it a few good parts and a few bad ones. It learns the difference and applies it to every unit that passes.
+
+### Does inspection stop if the network fails?
+
+No. The AI runs on the camera itself, so decisions continue without a network connection.
+
+### What is the difference between belt, roller and chain conveyors?
+
+A belt conveyor suits cartons, bags and mixed loads. A powered roller conveyor suits pallets, totes and heavy goods. A modular chain conveyor suits curves, slopes and areas that are washed down.
+
+### How do I work out conveyor throughput?
+
+Multiply belt speed in metres a second by 60, then divide by the distance from the front of one item to the front of the next. At 1.0 m/s and 0.8 m spacing, that is 75 items a minute.
+
+### How long can a Run conveyor be?
+
+Sections start at 500 mm and bolt together to 40 metres and beyond.
+
+### What does an automated storage and retrieval system do?
+
+An ASRS stores goods in tall racks and brings them out by crane or shuttle under software control. It uses the height of the building and records every movement. Stack is the Kelvane ASRS.
+
+### What is goods-to-person picking?
+
+The system brings each item to a fixed station, so the operator stays in one place and does not walk the aisles.
+
+### Can an ASRS connect to our ERP?
+
+Yes. Stack exchanges stock and order data with warehouse software and ERP systems, including SAP.
+
+### What software does Kelvane build?
+
+ERP, CRM, HR systems, SaaS platforms, APIs, integrations and dashboards. Kelvane also handles cloud deployment, testing and moving older systems to modern technology.
+
+### Can you move an old system without losing data?
+
+Yes, that is the aim of a modernisation project. Data is mapped, migrated and checked before the old system is switched off.
+
+### Can old machines be connected?
+
+Usually, yes. If a machine has a PLC, it can often be read over Modbus, OPC UA or MQTT. If it has none, added sensors or an operator tablet can capture its state.
+
+### How are alerts sent?
+
+By app, SMS, email or WhatsApp, when a reading passes a limit or a pattern looks unusual.
+
+### Which IoT platforms do you use?
+
+Common choices are MQTT, OPC UA, Modbus, Node-RED, AWS IoT, Azure IoT, InfluxDB and Grafana. The plant decides the mix.
+
